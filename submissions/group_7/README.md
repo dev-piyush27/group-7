@@ -1,16 +1,14 @@
 # group-7
 
 ## Team Members
+- Piyush Daga - https://github.com/dev-piyush27
 - Aarushi Ghosh-https://github.com/aarushi0618
 - Gaurav Murugesan - https://github.com/gaurav-murugesan
-- Piyush Daga - https://github.com/dev-piyush27
-- Darla Navadeep - [Spectrallrepos](https://github.com/Spectrallrepos)
-- Nishant Jat -
+- Darla Navadeep - https://github.com/Spectrallrepos
 
 ## Project links
-- PPT link: [ppt]
 - Hosted demo: [TokenTrend](https://tokentrendmu.vercel.app/)
-
+- PPT link: [PPT](https://docs.google.com/presentation/d/1LDK_AukqBYLAGgEZ0bK73OVlKm05BB7v/edit?usp=sharing&ouid=111733112794761245197&rtpof=true&sd=true)
 ---
 # Technical Implementation
 ## ML Engine & Technical Implementation
