@@ -1,4 +1,4 @@
-# group-7
+# TokenTrend
 
 ## Team Members
 - Piyush Daga - https://github.com/dev-piyush27
